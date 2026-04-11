@@ -1,4 +1,4 @@
-# 💸 Expens0
+# 💸 Expenso
 
 A modern and visually appealing Flutter expense tracking application built with clean architecture, smooth animations, and premium UI components.
 
